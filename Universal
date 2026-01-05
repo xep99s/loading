@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/alonyen/mm2/refs/heads/main/Vertex-V2.txt"))()
